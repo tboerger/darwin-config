@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.16.0](https://github.com/tboerger/darwin-config/compare/v1.15.0...v1.16.0) (2026-11-30)
+
+* automated release update [skip ci] ([727742c](https://github.com/tboerger/darwin-config/commit/727742cfd8fabc42223c73a209a679f8dede1c56))
+* automated release update [skip ci] ([edecd3e](https://github.com/tboerger/darwin-config/commit/edecd3e87db202174365d870bdd416e97e852636))
+* automated release update [skip ci] ([dbde175](https://github.com/tboerger/darwin-config/commit/dbde175c3d66ffb895cb4c79325e7a195feaa550))
+* **flake:** updated lockfile [skip ci] ([13082d0](https://github.com/tboerger/darwin-config/commit/13082d02187169006f9dccb815b9267d8ad0f125))
+* **flake:** updated lockfile [skip ci] ([b9bd336](https://github.com/tboerger/darwin-config/commit/b9bd336a10fa2b45f95e9dacb930f09720acc7f7))
+* **flake:** updated lockfile [skip ci] ([bac70ab](https://github.com/tboerger/darwin-config/commit/bac70abfe27c613df3d297fa9d3beea4d3353c64))
+
+### Features
+
+* install tunnelblick via brew ([a0d3cab](https://github.com/tboerger/darwin-config/commit/a0d3caba53762103c80ce6466050aa504651499d))
+* upgrade mise extension for vscode ([c361326](https://github.com/tboerger/darwin-config/commit/c3613261640b221c5df7dd188ba1dc9606848f0f))
+
+### Bugfixes
+
+* use new non-nix mise path ([acc962e](https://github.com/tboerger/darwin-config/commit/acc962e883f4dcc49084c7c6bba789f740d85d07))
+
 ## [1.15.0](https://github.com/tboerger/darwin-config/compare/v1.14.0...v1.15.0) (2026-11-09)
 
 ### Features
